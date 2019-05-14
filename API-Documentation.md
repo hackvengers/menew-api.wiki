@@ -1,5 +1,3 @@
-# API Documentation
-
 ## Get OCR bounding box
 
 ```
